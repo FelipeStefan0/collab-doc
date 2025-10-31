@@ -1,0 +1,109 @@
+# =========================
+# Root-level ignores
+# =========================
+*.log
+*.tmp
+*.swp
+*.DS_Store
+Thumbs.db
+node_modules/
+dist/
+build/
+target/
+out/
+.env
+.env.*
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# Java / Spring Boot
+# =========================
+# Compiled class files
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/maven-wrapper.properties
+target/
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Spring Boot specific
+application-*.yml
+application-*.yaml
+application-*.properties
+# Uncomment if you want to commit only example configs
+# !application-example.yml
+# !application-example.properties
+
+# IntelliJ IDEA
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# Logs and temp
+logs/
+*.log
+tmp/
+*.tmp
+hs_err_pid*
+
+# =========================
+# Angular / Frontend
+# =========================
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Angular build output
+/dist/
+/out-tsc/
+
+# Compiled JavaScript / TypeScript files
+*.js
+*.js.map
+
+# Angular environment files (sensitive)
+src/environments/environment.ts
+src/environments/environment.prod.ts
+
+# IDE files
+/.angular/cache/
+/.angular/
+/coverage/
+
+# =========================
+# OS Specific
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# =========================
+# Others
+# =========================
+# Ignore temporary files created by editors
+*.orig
+*.bak
+*.rej
+*.swo
+*.swp
